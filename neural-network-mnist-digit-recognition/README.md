@@ -5,7 +5,7 @@
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-4CAF50)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
-A deep learning–based project that applies a **neural network** to recognize handwritten digits from image data, demonstrating core concepts of image classification using dense layers.
+A deep learning-based project that applies a **neural network** to recognize handwritten digits from image data, demonstrating core concepts of image classification using dense layers.
 
 ---
 
@@ -13,7 +13,7 @@ A deep learning–based project that applies a **neural network** to recognize h
 
 This project focuses on designing and training a **neural network** for handwritten digit recognition, a classic task in machine learning and pattern recognition.
 
-The model operates on **flattened grayscale images** and classifies digits into **10 classes (0–9)**. The emphasis is on **neural network training, evaluation, and performance analysis**, rather than convolution-based feature extraction.
+The model operates on **flattened grayscale images** and classifies digits into **10 classes (0 to 9)**. The emphasis is on **neural network training, evaluation and performance analysis**, rather than convolution-based feature extraction.
 
 ---
 
@@ -83,6 +83,12 @@ Training configuration includes:
 
 ## 👤 Author
 
-**Sajidur Rahman Sajid**  
-Computer Science & Engineering (CSE)  
-Aspiring **AI / Machine Learning Engineer**
+**Sajidur Rahman Sajid**: Full-Stack Developer and AI engineer from Dhaka.<br>
+BSc in CSE at American International University-Bangladesh (AIUB).
+
+<p>
+  <a href="https://www.sajidur.me"><img src="https://img.shields.io/badge/Portfolio-0B0E1A?style=flat-square&logo=googlechrome&logoColor=9B8CFA" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sajidur-rahman-sajid/"><img src="https://img.shields.io/badge/LinkedIn-0B0E1A?style=flat-square&logo=linkedin&logoColor=8B7CF6" alt="LinkedIn"></a>
+  <a href="https://github.com/Saji-d"><img src="https://img.shields.io/badge/GitHub-0B0E1A?style=flat-square&logo=github&logoColor=EEF0FA" alt="GitHub"></a>
+  <a href="mailto:sajid.stem@gmail.com"><img src="https://img.shields.io/badge/Email-0B0E1A?style=flat-square&logo=gmail&logoColor=9B8CFA" alt="Email"></a>
+</p>
